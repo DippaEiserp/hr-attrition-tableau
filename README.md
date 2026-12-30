@@ -24,3 +24,6 @@ IBM HR Analytics Employee Attrition sample dataset (fictional data, via Kaggle).
 ## Limitations
 - Human Resources has only 63 employees, and some job level groups have fewer than 35 people
 - These are correlations, not proof that overtime causes attrition
+  
+## Recommendation
+Review overtime workloads for job level 1 roles first, where the attrition gap is largest, and track whether attrition drops.
