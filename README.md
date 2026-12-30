@@ -4,7 +4,7 @@ Interactive dashboard analyzing employee attrition across 1,470 records.
 
 **Live dashboard:** https://public.tableau.com/views/HRAttritionAnalysis_17985869749660/HRAttritionDashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard1.png)
 
 ## Data
 IBM HR Analytics Employee Attrition sample dataset (fictional data, via Kaggle).
